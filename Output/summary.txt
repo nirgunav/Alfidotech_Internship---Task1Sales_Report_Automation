@@ -1,0 +1,15 @@
+Sales report Summary
+-------------------------
+
+generated On: 23-07-2026 23:16:56
+
+Total Orders: 100
+Total Quantity Sold:304Total Revenue : Rs4831982.00
+Highest Sale : Rs292050.00
+Lowest Sale : Rs708.00
+Average Sale : Rs48319.82
+Category-wise Revenue
+---------------------------
+Electronics : rs4496508.00
+Accessories : rs272698.00
+Networking : rs62776.00

@@ -1,0 +1,101 @@
+OrderID,CustomerName,Product,Category,Quantity,UnitPrice
+1001,Neha,Laptop,Electronics,3,55000
+1002,Anjali,Monitor,Electronics,2,18000
+1003,Neha,Speaker,Accessories,5,3500
+1004,Amit,SSD,Electronics,4,4500
+1005,Priya,Laptop,Electronics,1,55000
+1006,Karan,Monitor,Electronics,5,18000
+1007,Swathi,Laptop,Electronics,5,55000
+1008,Karan,Router,Networking,5,2800
+1009,Deepa,Monitor,Electronics,4,18000
+1010,Rohit,Headphones,Accessories,1,2500
+1011,Sneha,Router,Networking,4,2800
+1012,Ramesh,Headphones,Accessories,2,2500
+1013,Karan,Projector,Electronics,3,42000
+1014,Neha,Mouse,Accessories,4,600
+1015,Neha,Printer,Electronics,3,15000
+1016,Swathi,Headphones,Accessories,1,2500
+1017,Nikhil,Webcam,Accessories,1,1800
+1018,Harish,Mouse,Accessories,5,600
+1019,Pooja,Power Bank,Accessories,5,1500
+1020,Kavya,SSD,Electronics,2,4500
+1021,Amit,Laptop,Electronics,2,55000
+1022,Pooja,Mouse,Accessories,2,600
+1023,Neha,Tablet,Electronics,3,22000
+1024,Nikhil,Speaker,Accessories,3,3500
+1025,Sneha,Printer,Electronics,3,15000
+1026,Karan,Speaker,Accessories,3,3500
+1027,Amit,SSD,Electronics,2,4500
+1028,Divya,Router,Networking,2,2800
+1029,Sneha,Smartphone,Electronics,4,35000
+1030,Vikram,Hard Drive,Electronics,5,6000
+1031,Anjali,Speaker,Accessories,3,3500
+1032,Priya,Monitor,Electronics,1,18000
+1033,Ramesh,Tablet,Electronics,3,22000
+1034,Amit,Monitor,Electronics,5,18000
+1035,Ramesh,Monitor,Electronics,4,18000
+1036,Harish,Hard Drive,Electronics,4,6000
+1037,Arjun,Headphones,Accessories,2,2500
+1038,Anjali,Router,Networking,5,2800
+1039,Divya,Headphones,Accessories,5,2500
+1040,Deepa,Hard Drive,Electronics,5,6000
+1041,Harish,Printer,Electronics,2,15000
+1042,Arjun,Webcam,Accessories,4,1800
+1043,Amit,Projector,Electronics,1,42000
+1044,Neha,Keyboard,Accessories,2,1200
+1045,Deepa,SSD,Electronics,1,4500
+1046,Harish,Tablet,Electronics,5,22000
+1047,Nikhil,Webcam,Accessories,3,1800
+1048,Divya,Power Bank,Accessories,1,1500
+1049,Neha,Speaker,Accessories,5,3500
+1050,Vikram,Projector,Electronics,3,42000
+1051,Neha,Headphones,Accessories,4,2500
+1052,Sneha,Smartphone,Electronics,1,35000
+1053,Vikram,Webcam,Accessories,2,1800
+1054,Suresh,Hard Drive,Electronics,1,6000
+1055,Pooja,Power Bank,Accessories,5,1500
+1056,Swathi,Monitor,Electronics,2,18000
+1057,Kavya,Projector,Electronics,2,42000
+1058,Divya,Projector,Electronics,5,42000
+1059,Rahul,SSD,Electronics,3,4500
+1060,Meena,Laptop,Electronics,1,55000
+1061,Kavya,Hard Drive,Electronics,3,6000
+1062,Anjali,Laptop,Electronics,2,55000
+1063,Rohit,Mouse,Accessories,1,600
+1064,Meena,Power Bank,Accessories,1,1500
+1065,Divya,Projector,Electronics,2,42000
+1066,Arjun,Speaker,Accessories,4,3500
+1067,Divya,Keyboard,Accessories,3,1200
+1068,Suresh,Power Bank,Accessories,5,1500
+1069,Deepa,Monitor,Electronics,5,18000
+1070,Karan,Router,Networking,3,2800
+1071,Harish,Speaker,Accessories,3,3500
+1072,Nikhil,Hard Drive,Electronics,5,6000
+1073,Nikhil,Mouse,Accessories,2,600
+1074,Anjali,Mouse,Accessories,3,600
+1075,Rahul,SSD,Electronics,5,4500
+1076,Anjali,SSD,Electronics,2,4500
+1077,Rahul,Mouse,Accessories,1,600
+1078,Anjali,Mouse,Accessories,1,600
+1079,Ramesh,Mouse,Accessories,5,600
+1080,Anjali,Headphones,Accessories,4,2500
+1081,Karan,Webcam,Accessories,2,1800
+1082,Rohit,SSD,Electronics,4,4500
+1083,Anjali,Projector,Electronics,4,42000
+1084,Deepa,Monitor,Electronics,1,18000
+1085,Neha,Speaker,Accessories,4,3500
+1086,Kavya,Tablet,Electronics,4,22000
+1087,Nikhil,Power Bank,Accessories,1,1500
+1088,Neha,Laptop,Electronics,4,55000
+1089,Ramesh,Projector,Electronics,1,42000
+1090,Anjali,Monitor,Electronics,2,18000
+1091,Divya,Smartphone,Electronics,2,35000
+1092,Deepa,Keyboard,Accessories,3,1200
+1093,Nikhil,Monitor,Electronics,1,18000
+1094,Nikhil,Projector,Electronics,5,42000
+1095,Neha,Laptop,Electronics,5,55000
+1096,Rahul,Mouse,Accessories,2,600
+1097,Sneha,Tablet,Electronics,4,22000
+1098,Meena,Monitor,Electronics,4,18000
+1099,Priya,Keyboard,Accessories,4,1200
+1100,Rahul,Tablet,Electronics,3,22000
